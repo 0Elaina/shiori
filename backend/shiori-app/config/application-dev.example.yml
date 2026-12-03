@@ -1,0 +1,27 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://127.0.0.1:5432/shiori
+    username: postgres
+    password: <your-postgres-password>
+  data:
+    redis:
+      host: 127.0.0.1
+      port: 6379
+      password: <your-redis-password>
+      database: 3
+  rabbitmq:
+    host: 127.0.0.1
+    port: 5672
+    username: <your-rabbitmq-username>
+    password: <your-rabbitmq-password>
+    virtual-host: /
+
+shiori:
+  storage:
+    s3:
+      endpoint: http://127.0.0.1:9000
+      access-key: <your-s3-access-key>
+      secret-key: <your-s3-secret-key>
+      bucket: shiori
+      region: us-east-1
+      path-style-access: true

@@ -1,0 +1,23 @@
+### OS ###
+.DS_Store
+Thumbs.db
+
+### IDE ###
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+### Environment & Secrets ###
+.env
+.env.local
+.env.*.local
+
+### Logs ###
+logs/
+*.log
+
+### Local Agent Context ###
+AGENTS.md
+CONTEXT.md
