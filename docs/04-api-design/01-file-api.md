@@ -286,8 +286,7 @@
     ],
     "total": 1,
     "page": 1,
-    "size": 20,
-    "totalPages": 1
+    "size": 20
   }
 }
 ```

@@ -27,7 +27,7 @@
 }
 ```
 
-分页数据统一封装在 `data` 的 `PageResult<T>` 中，包含 `items`、`total`、`page`、`size`、`totalPages` 五个字段；对外响应 VO 中的主键与账号 ID 字段统一输出为 `String`。
+分页数据统一封装在 `data` 的 `PageResult<T>` 中，包含 `items`、`total`、`page`、`size` 四个字段；对外响应 VO 中的主键与账号 ID 字段统一输出为 `String`。
 
 每次 HTTP 响应均在响应头中返回 `X-Request-Id` 用于前后端日志串联排查（客户端传入非空值时原样透传，缺失时自动生成 32 位随机 ID）。
 
