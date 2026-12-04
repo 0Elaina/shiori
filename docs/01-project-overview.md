@@ -42,7 +42,7 @@ Shiori 是一个面向 C 端用户的原创小说阅读与创作平台，提供�
 | 代码与对象转换 | Lombok、手写转换 | 减少样板代码；DTO/VO 与实体转换显式手写，不引入 MapStruct |
 | 参数校验与日志 | Jakarta Validation、SLF4J + Logback | 统一入参校验与标准日志输出 |
 | 接口文档 | SpringDoc OpenAPI 3 | 依据代码注解自动生成 OpenAPI 契约文档 |
-| 对象存储客户端 | AWS SDK for Java v2（S3） | 以标准 S3 协议对接 RustFS |
+| 对象存储与内容检测 | AWS SDK for Java v2（S3）、Apache Tika（`tika-core`） | 以标准 S3 协议对接 RustFS，并用轻量魔数引擎核验上传文件真实类型 |
 
 ### 3.2 前端技术栈
 
