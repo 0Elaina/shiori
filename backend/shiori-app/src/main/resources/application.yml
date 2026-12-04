@@ -17,8 +17,25 @@ spring:
     locations: classpath:db/migration
 
 mybatis-plus:
+  mapper-locations: classpath*:/mapper/**/*.xml
   configuration:
     map-underscore-to-camel-case: true
+
+shiori:
+  file:
+    storage:
+      path-style-access: true
+      auto-init-buckets: false
+      upload-url-expire: 15m
+      download-url-expire: 15m
+    upload:
+      user-max-size: 5MB
+      admin-max-size: 10MB
+    cleanup:
+      enabled: true
+      cron: "0 */5 * * * *"
+      delete-grace-period: 24h
+      batch-size: 200
 
 management:
   endpoints:

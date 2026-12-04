@@ -28,7 +28,7 @@
 - **PostgreSQL**：使用独立的数据库实例（库名 `shiori`），表结构变更统一由 Flyway 迁移脚本管理。
 - **Redis**：使用独立逻辑库（本地共享容器使用 DB `3`）并统一以 `shiori:` 作为 Key 前缀命名空间。
 - **RabbitMQ**：本地开发接入默认 Virtual Host `/`（生产环境按需隔离独立 Virtual Host）。
-- **RustFS**：使用独立的 Bucket（`shiori`，开启 Path-Style 访问），通过 AWS SDK v2 S3 协议接入。
+- **RustFS**：使用独立双桶（公开只读桶 `shiori-public` 与私有受控桶 `shiori-private`，开启 Path-Style 访问；`dev` 环境启用自动初始化双桶策略、暂存区生命周期与 CORS），通过 AWS SDK v2 S3 协议接入。
 - **敏感配置**：本地连接地址、账号密码与密钥统一通过未入库的本地配置文件或环境变量注入，严禁将真实凭证提交至 Git 仓库。
 
 ## 4. Git 协作规范
