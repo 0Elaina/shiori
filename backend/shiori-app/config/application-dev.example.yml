@@ -17,11 +17,17 @@ spring:
     virtual-host: /
 
 shiori:
-  storage:
-    s3:
+  file:
+    storage:
       endpoint: http://127.0.0.1:9000
+      public-base-url: http://127.0.0.1:9000/shiori-public
+      region: us-east-1
       access-key: <your-s3-access-key>
       secret-key: <your-s3-secret-key>
-      bucket: shiori
-      region: us-east-1
+      public-bucket: shiori-public
+      private-bucket: shiori-private
       path-style-access: true
+      auto-init-buckets: true
+      cors-allowed-origins:
+        - http://localhost:5173
+        - http://localhost:5174
